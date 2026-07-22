@@ -1,0 +1,694 @@
+*{
+    padding:0px;
+    margin: 0px;
+     box-sizing: border-box;
+}
+
+#offer{
+    border:1px solid red;
+    height:20px;
+    border:none;
+}
+#navbar{
+    border:1px solid red;
+    height:80px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: black;
+    color:white;
+    position:sticky;
+    top:0px;
+    z-index: 1;
+    border:none;
+  
+}
+.main{
+     border:1px solid red;
+     height:70px;
+     width: 50%;
+     display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+     border:none;
+  
+  
+
+}
+.main1{
+    border:1px solid red;
+    height:50px;
+    width:30%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background-color: transparent;
+    justify-content: space-around;
+    border-radius: 50%;
+    border:none;
+  
+}
+#h1{
+    background-color: black;
+    color: aliceblue;
+    height: 30px;
+    width:100%;
+     box-shadow: 10px 20px 10px rgb(0, 0, 0);
+
+}
+.main2{
+    border:1px solid red;
+    height:70px;
+    width:25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border:none;
+}
+.main1,.main2:hover{
+    cursor:grabbing;
+}
+#pic{
+    border:1px solid rgb(34, 0, 255);
+    height:500px;
+    width: 100%;
+    display: flex;  
+    align-items: center;
+    background-image: url("https://cdn.sanity.io/images/qa41whrn/prod/0e68eb357c88f12002b457d60deaf589a1b15c4c-6000x2167.jpg");
+    background-size: cover;
+    background-position:center;
+    padding-left: 40px;
+    padding-top: 60px;
+     border: none;
+}
+.two{
+    border:1px solid black;
+    height: 300px;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+     border: none;
+}
+#re1{
+    font-size: 40px;
+    color:white;  
+}
+#rr{
+    font-size: 2p5x;
+     color:white;
+}
+#showup{
+    margin-top: 20px;
+    padding: 12px 25px;
+    background:white;
+    color:black;
+    font-size: 18px;
+    border: none;
+}
+.red{
+    border:1px solid red;
+    height:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border:none;
+}
+.free{
+     border:1px solid red;
+    height:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border:none;
+}
+.free1{
+    border:4px solid rgb(237, 84, 7);
+     height:150px;
+     width:10%; 
+    display: flex;  
+    border-radius: 50%;
+
+}
+.round{
+     border:3px solid red;
+     height:90px;
+     width:10%; 
+    display: flex;  
+    border-radius: 80%;
+    justify-content: center;
+    align-items: center;  
+    background-color: grey;
+    color: white;
+    font-weight: bold;
+     
+}
+#h11{
+    border:1px solid red;
+    height:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:none;
+}
+#g1{
+    border:1px solid red;
+    height:250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    border:none;
+}
+.g21{
+      border:1px solid red;
+       height:180px;
+       width:22%;
+       display: flex;
+       background-image: url("https://extrabutterny.in/cdn/shop/files/SpeedcatBlack1_x2400.webp?v=1726490284");
+        background-size: cover;
+    padding-left: 40px;
+    padding-top: 22px; 
+        justify-content: center; 
+        align-items: end;
+        border:none;
+        
+}
+.g22{
+      border:1px solid red;
+       height:180px;
+       width:22%;
+       display: flex;
+       background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/396464/01/sv01/fnd/EEA/fmt/png/Palermo-Leather-Sneakers-Unisex");
+        background-size: cover;
+        padding-left: 40px;
+        padding-top: 22px; 
+        position: 4px;
+        top:20px;                       
+            justify-content: center; 
+            align-items: end;
+            border:none;
+}
+
+.g23{
+    border:1px solid red;
+       height:180px;
+       width:22%;
+       display: flex;
+       background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/391927/01/sv01/fnd/IND/fmt/png/Future-Rider-New-Core-Sneakers");
+        background-size: cover;
+    padding-left: 40px;
+    padding-top: 22px; 
+        justify-content: center; 
+        align-items: end;
+        border:none;
+}
+.g24{
+    border:1px solid red;
+       height:180px;
+       width:22%;
+       display: flex;
+       background-image: url("https://images.puma.net/images/403275/02/sv01/fnd/KSA/");
+        background-size: cover;
+    padding-left: 40px;
+    padding-top: 22px; 
+        justify-content: center; 
+        align-items: end;
+        border:none;
+}
+.g25{
+    border:1px solid red;
+       height:180px;
+       width:22%;
+       display: flex;
+       background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/401754/01/sv01/fnd/IND/fmt/png/Inverse-Upgrade-Unisex-Sneakers");
+        background-size: cover;
+        height:180px;
+        width:22%;
+         padding-left: 40px;
+         padding-top: 22px;  
+         justify-content: center;
+         align-items: end;
+         border:none;
+}
+.g21,.g22,.g23,.g24,.g25{
+    box-shadow: 0px 0px 10px rgb(28, 3, 3);
+    
+}
+.style1{
+    border:1px solid red;
+       height:50px;
+       width:50%;
+       display: flex;
+       justify-content:center;
+       align-items: center;
+       font-size:20px;
+       font-weight: bold;
+       color: #170101;
+       align-items: end;
+       border:none;
+}
+#middle{
+    border:1px solid rgb(71, 7, 210);
+       height:500px;
+       display: flex;
+       background-image: url("https://cdn.sanity.io/images/qa41whrn/prod/b9aa141478c2419af7596d7c826ad4e2af41b3ce-6000x2167.jpg");
+       background-size: cover;
+       background-position:center;
+       padding-left: 0px;
+       padding-top: 90px;
+       border: none;
+}
+#d1{
+     border:1px solid rgb(71, 7, 210);
+       height:250px;
+       width:50%;
+       justify-content: center;
+       position: relative;
+       top:150px;
+       left:50px;
+       background-color: transparent;
+       color:white;
+       border:none;
+
+}
+#shoes{
+    border:1px solid red;
+    height:700px;
+    display: flex;
+    justify-content: space-between;
+    right: 5px;
+    border:none;
+}
+.shoe1{
+    border:1px solid red;
+    height:700px;
+    width: 49%;
+    display: flex;
+     background-image: url("https://cdn.sanity.io/images/qa41whrn/prod/049ec087b53703e2e48d1cb30c958424e8b03840-4167x5417.jpg");
+     background-size: cover;
+     border:none;
+}
+.shoe2{
+    border:1px solid red;
+    height:700px;
+    width: 49%;
+    display: flex;
+    background-image: url("https://cdn.sanity.io/images/qa41whrn/prod/edcc078107b8af2e002ce566483f3981a9b9c513-2083x2708.jpg");
+     background-size: cover;
+      border:none;
+}
+
+.text1{
+    border:1px solid rgb(0, 0, 0);
+    height:30px;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    top:650px;
+    background-color: transparent;
+    color: white;
+     border:none;
+}
+#tx{
+    font-size: 50px;
+    font-weight: bold;
+}
+.t34{
+     border:1px solid red;
+       height:350px; 
+       display: flex;  
+       justify-content: space-evenly;
+       border:none;
+}
+.tt3{
+     border:1px solid red;
+       height:350px;
+       width:24%;  
+       display: flex;
+       background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFV0bKBHbf3vX_UXmHaTQZxPJd5TYIApIEbZSmIsr3JPugxTbW86lb5fP0sgu_7KdBe48&usqp=CAU");
+       background-size: cover;
+        border:none;
+ 
+}
+.tt4{
+     border:1px solid red;
+       height:350px;
+       width:24%;  
+       display: flex; 
+       background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKyFWxDWRW58Wt8N-HfllchN0ZxZJSQAWqLMLYXfxbxLrWnLHQV6qF8mqxU9no_rkh0iw&usqp=CAU");
+       background-size: cover;
+        border:none;
+
+}
+.tt5{
+     border:1px solid red;
+        height:350px;
+       width:24%;  
+       display: flex; 
+       background-image: url("https://sneakerize.gr/wp-content/uploads/2025/09/puma-x-ripndip-reignite-the-chaos-with-lord-nermal-for-drop-two-sneakerize.gr-14-scaled.webp");
+       background-size: cover; border:none;
+
+}
+.tt6{
+     border:1px solid red;
+        height:350px;
+       width:24%;  
+       display: flex; 
+       background-image: url("https://media.licdn.com/dms/image/v2/D4E22AQFi_sUyBTHq-Q/feedshare-shrink_800/feedshare-shrink_800/0/1733217015007?e=2147483647&v=beta&t=KMIzW0fwurotj4HuZWBDFtpzIyRHQAz42MF2xryzWcg");
+       background-size: cover; border:none;
+
+}
+.tt8{
+    border:1px solid red;
+      height:350px;
+       width:100%;
+       display:flex;
+       justify-content:center;
+       align-items: end;
+       background-color: transparent;
+       color: white;
+       font-size: 30px;
+       font-weight: bold;
+       background-color: transparent;
+       border:none;
+}
+.t5{
+    border:1px solid red;
+    height:600px;
+    display:flex;
+    justify-content:space-between;
+     border:none;
+
+}
+.t8{
+    border:1px solid red;
+    height:600px;
+    width:50%;
+    display:flex;
+    background-image: url("https://cdn.sanity.io/images/qa41whrn/prod/4bfdde12f88e769424b956f18c53657e93d49c22-3200x3200.jpg");
+    background-size:cover;
+    background-position:center;
+     border:none;
+
+
+}
+.t0{
+    border:1px solid red;
+    height:600px;
+    width:50%;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    border:none;
+    
+}
+.you{
+    font-size: 45px;
+    
+}
+.trr{
+    height:30px;
+    width:45%;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color:white;
+     border:none;
+}
+.mid{
+    border:1px solid blue;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    /* box-shadow:0px 0px 10px rgba(0, 0, 0, 0.482); */
+    border:none;
+    
+}
+.mid1{
+    border:1px solid blue;
+    height: 300px;
+    width: 19%;
+    display: flex;
+    background-image: url("https://pbs.twimg.com/media/GkT8rKeWMAATA6E.jpg");
+    background-size: cover;
+    align-items: end;   
+    border:none;
+
+}
+.mid2{
+     border:1px solid blue;
+    height: 300px;
+    width: 19%;
+    display: flex;
+     background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/108189/03/dt01/fnd/VNM/fmt/png/FUTURE-8-ULTIMATE-AG-Football-Boots-Unisex");
+    background-size: cover;
+    align-items: end;   
+    border:none;
+}
+.mid3{
+     border:1px solid blue;
+    height: 300px;
+    width: 19%;
+    display: flex;
+     background-image: url("https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/original/products/74941/387814/PUM2571_1000_10__12904.1736353192.jpg");
+    background-size: cover;
+    align-items: end;   
+    border:none;
+}
+.mid4{
+     border:1px solid blue;
+    height: 300px;
+    width: 19%;
+    display: flex;
+     background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,e_sharpen/global/524360/46/mod06/fnd/TUR/w/1000/h/1000/fmt/png");
+    background-size: cover;
+    align-items: end;   
+    border:none;
+}
+.mid5{
+     border:1px solid blue;
+    height: 300px;
+    width: 19%;
+    display: flex;
+     background-image: url("data:image/jpeg;base64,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");
+    background-size: cover;
+    align-items: end;   
+    border:none;
+}
+.mid11{
+    border:1px solid blue;
+    height: 30px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: transparent;
+    color: white;  
+    border:none;
+    
+}
+.y1{
+     border:1px solid blue;
+    height: 600px;
+    display: flex;
+    background-image:url("https://c8.alamy.com/zooms/9/62d6a166a1404656bcdd808cd20add64/2jgx00c.jpg");
+    background-size:cover;
+    /* background-position:center; */
+     border:none;
+}
+.y2{ 
+    border:1px solid blue;
+    height:150px;
+    width:31%;
+    justify-content: flex-end;
+    justify-content: end;
+    position: relative;
+    top:50%;
+    left:68%; 
+    border:none;  
+}
+.trrrr{
+    height:40PX;
+    width:40%;
+    background-color: black;
+    color: white;
+    border:none;
+}
+#tp{
+
+    font-weight:bold;
+    font-size:30px;
+
+}
+.footer{
+    border:1px solid blue;
+    height: 600px;
+    display: flex;  
+    justify-content: space-between;  
+    background-color: black;
+    color:white;   
+    border:none;       
+
+
+}
+.gat{
+    border:1px solid blue;
+    height: 600px;
+    width:24%;
+    border:none;
+     
+}
+.gat1{
+    border:1px solid blue;
+    height: 600px;
+    width:24%;
+    
+    justify-content: center;
+    border:none;
+}
+
+.h4{
+    font-size: 30px;
+}
+#stay{
+     border:1px solid blue;
+    height: 50px;
+    width:100%;
+    display: flex;
+    border:none;
+
+}
+#pumaapp{
+     border:1px solid blue;
+    height: 80px;
+     width:100%;
+     display: flex;
+     justify-content: space-evenly;
+     align-items: end;
+     border:none;
+}
+.app{
+      border:1px solid blue;
+    height: 50px;
+    width:25%;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    border:none;
+
+
+}
+.app1{
+    border:2px solid white;
+    height: 80px;
+    width:25%;
+    background-image: url("https://wallpapers.com/images/hd/puma-red-neon-logo-9udafky0mmya83bm.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    justify-content:center;
+    align-items: end;
+   
+    
+}
+.trac{
+    
+    height: 20px;
+     width:100%;
+     display: flex;
+    justify-content:center;
+    align-items: end;
+    border:none;
+
+}
+.footer1{
+    border:2px solid black;
+    height: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border:none;
+
+
+}
+.gh1{
+       border:2px solid black;
+    height: 50px;
+    width:40%;
+    display: flex;
+    background-image: url("https://i0.wp.com/365webresources.com/wp-content/uploads/2016/06/Vector-credit-cards-icons.png?resize=400%2C300&ssl=1");
+    background-size: cover;
+    background-position: center;
+}
+.gh2{
+    border:2px solid rgb(253, 3, 3);
+    height: 60px;
+    width:25%;
+    display: flex;
+    border:none;
+}
+.gh3{
+    border:2px solid black;
+    height: 50px;
+    width: 25%;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+.k11{
+    border:2px solid black;
+    height: 50px;
+    width: 50%;
+    border:none;
+    
+}
+.img{
+height: 50px;
+    width: 50px;
+   border:none;
+}
+#tyy{
+    border:2px solid white;
+      height:50px;
+      width:100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     background-color: black;
+     color:white;
+     border:none;
+     
+   
+}
+#ooo{
+     border:2px solid rgb(16, 14, 14);
+    height: 50px;
+    width: 25%;
+    border:none;
+}
+
+.chartbot{
+    border:2px solid red;
+    height:70px;
+    width:70px;
+    position: fixed;
+    bottom:10%;
+    left:90%;
+    border-radius: 50%;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/073/495/198/small/puma-logo-circular-glossy-icon-with-transparent-background-free-png.png");
+    background-size:cover ;
+    background-position: center;
+    border: none;
+}
+.chartbot:hover{
+    background-color: red;
+}
